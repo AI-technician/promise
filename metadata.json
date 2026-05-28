@@ -1,0 +1,6 @@
+{
+  "name": "최현덕 공약 웹사이트",
+  "description": "남양주시 최현덕 후보의 10대 핵심 공약 안내 웹사이트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
