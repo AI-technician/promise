@@ -52,6 +52,16 @@ export function Navbar() {
           </div>
           
           <div className="flex items-center gap-2">
+            <a 
+              href="#pledges" 
+              className={`text-sm font-semibold transition-colors px-4 py-2 rounded-md ${
+                isScrolled 
+                  ? "text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-900/30" 
+                  : "text-white hover:bg-white/10"
+              }`}
+            >
+              공약 보기
+            </a>
             <button
               onClick={toggle}
               className={`p-2 rounded-md transition-colors ${
@@ -63,16 +73,6 @@ export function Navbar() {
             >
               {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
             </button>
-            <a 
-              href="#pledges" 
-              className={`text-sm font-semibold transition-colors px-4 py-2 rounded-md ${
-                isScrolled 
-                  ? "text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-900/30" 
-                  : "text-white hover:bg-white/10"
-              }`}
-            >
-              공약 보기
-            </a>
           </div>
         </div>
       </div>
