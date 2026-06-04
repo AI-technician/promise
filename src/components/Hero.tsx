@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-slate-900 text-slate-50 py-20 lg:py-32">
+    <section id="home" className="relative overflow-hidden bg-slate-900 text-slate-50 py-20 lg:py-32">
       <div className="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1514565111-b7120dbf038f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center"></div>
       <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 to-slate-900"></div>
       
@@ -23,7 +23,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          시민이 직접 참여하고 결정하는 주민주권도시, <br className="hidden sm:block" />
+          직접 참여하고 결정하는 주민 주권도시, <br className="hidden sm:block" />
           남양주의 더 나은 미래를 위해 10가지 핵심 정책을 추진합니다.
         </motion.p>
         
